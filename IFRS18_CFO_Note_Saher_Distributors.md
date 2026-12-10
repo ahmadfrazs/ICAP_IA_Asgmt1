@@ -74,7 +74,7 @@ The SECP notifies IFRS on ICAP's recommendation under **section 225 of the Compa
 | FY2026 (latest audited) | 1 Jul 2025 – 30 Jun 2026 | IAS 1 | Not restated, since early adoption is not recommended |
 | **FY2027** | 1 Jul 2026 – 30 Jun 2027 | IAS 1, later **restated** | **Comparative.** It begins before 1 January 2027, so IFRS 18 is not mandatory for it |
 | **FY2028** | 1 Jul 2027 – 30 Jun 2028 | **IFRS 18** | **First IFRS 18 year**: the first year beginning on or after 1 January 2027 |
-| HY Dec 2027 | 1 Jul – 31 Dec 2027 | IFRS 18 (IAS 34) | First interim report; HY Dec 2026 restated |
+| Q1 Sep 2027 | 1 Jul – 30 Sep 2027 | IFRS 18 (IAS 34) | First interim report (quarterly accounts, Companies Act s.237); Q1 Sep 2026 restated, then HY Dec 2026 and 9M Mar 2027 |
 
 Because restatement is retrospective, every FY2027 transaction must be classifiable by category and by nature. Reconstructing this after the year closes, from function-based ledgers, is slow and error-prone, and the auditors will expect an audit trail for each reclassification. The FY2027 annual report must also disclose IFRS 18 as **issued but not yet effective** (IAS 8), quantifying the expected impact where it is known.
 
@@ -229,7 +229,7 @@ The outcome **depends on the contractual EBITDA definition**:
 ### 5.4 Effect on investor briefings
 
 - Current briefings use "Operating profit", "EBITDA" and "Core profit". The recommended EBITDA (D3) is **not an MPM**. "Core profit" would be an **audited MPM**, with tax and NCI effects, so retire it or disclose it in full (D4).
-- **Headline operating profit falls by about 10%** and **operating cash flow rises by about Rs 270m**, both with no economic change. Use the C3 reconciliation and the cash-flow bridge in the FY2027 results and the December 2027 interim.
+- **Headline operating profit falls by about 10%** and **operating cash flow rises by about Rs 270m**, both with no economic change. Use the C3 reconciliation and the cash-flow bridge in the FY2027 results and the first IFRS 18 quarterly report (September 2027).
 - Apply one set of definitions across the Directors' Report, PSX announcements and the corporate briefing session.
 - **Suggested message for analysts:** *"From FY2028 our results follow IFRS 18. Returns on cash and investments, and our share of the associate's results, now sit below operating profit, and interest paid moves to financing cash flows. Reported operating profit is therefore about 10% lower and operating cash flow higher, with no change to net profit, EPS, cash generation or dividend capacity. A full reconciliation is provided."*
 
@@ -246,7 +246,7 @@ The outcome **depends on the contractual EBITDA definition**:
 | 5 | Agree with the auditors on levies, the Fourth Schedule mapping and assumption A2; file the Gazette copy of S.R.O. 2444 | Financial Reporting | 30 Apr 2027 |
 | 6 | Prepare mock FY2027 IFRS 18 accounts: profit or loss, IAS 7, para 83 note, MPM note, C3 reconciliation | Financial Reporting | 31 Aug 2027 |
 | 7 | Include the IAS 8 "issued, not yet effective" disclosure in the FY2027 annual report | Financial Reporting | Sep 2027 |
-| 8 | Issue the first IFRS 18 interim (HY Dec 2027) | Financial Reporting | Feb 2028 |
+| 8 | Issue the first IFRS 18 interim (Q1 Sep 2027) | Financial Reporting | Oct 2027 |
 | 9 | Train staff, the Audit Committee and the Board | CFO office | From Q1 2027 |
 
 **Rules of thumb:** operating is the default category; FX and fees follow their source; avoid unexplained "other"; any public profit subtotal outside para 118 is an audited MPM.
